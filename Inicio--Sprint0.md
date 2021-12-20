@@ -1,0 +1,1 @@
+Como primer Sprint tenemos que definir las historias de usuario y maquetado del sitio
